@@ -2,6 +2,6 @@
 
 int main()
 {
-    std::cout << "Learning Git and GitHub!" << std::endl;
+    std::cout << "Changes from feature branch!" << std::endl;
     return 0;
 }
