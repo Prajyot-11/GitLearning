@@ -2,6 +2,6 @@
 
 int main()
 {
-    std::cout << "Changes from master branch!" << std::endl;
+    std::cout << "Changes from feature branch!" << std::endl;
     return 0;
 }
